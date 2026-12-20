@@ -30,17 +30,13 @@ Project Structure
 Book-Nodejs/
 
 ├── src/
-│  
-├── config/
+│   ├── config/
 │   │   └── db.js                    # MongoDB connection
-│   
-├── controllers/
+│   ├── controllers/
 │   │   └── book-controller.js       # Book CRUD controller functions
-│   
-├── models/
+│   ├── models/
 │   │   └── book-model.js            # Mongoose book schema and model
-│   
-├── routes/
+│   ├── routes/
 │   │   ├── book-routes.js           # Book API routes
 │   │   └── index.js                 # Main API router
 │   └── app.js                       # Express app and middleware setup
