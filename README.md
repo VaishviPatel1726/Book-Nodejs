@@ -2,7 +2,7 @@
 
 A backend REST API project built with Node.js, Express.js, MongoDB, and Mongoose. This project performs CRUD (Create, Read, Update, Delete) operations on book records stored in a local MongoDB database.
 
-##Features
+## Features
 
 - Connects to a local MongoDB database named book.
 - Creates a new book record.
@@ -12,7 +12,7 @@ A backend REST API project built with Node.js, Express.js, MongoDB, and Mongoose
 - Uses JSON request and response data.
 - Handles basic empty-field checks and API errors.
 
-##Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -25,7 +25,7 @@ A backend REST API project built with Node.js, Express.js, MongoDB, and Mongoose
 | Postman | API testing |
 | MongoDB Compass | Database GUI |
 
-##Project Structure
+## Project Structure
 
 Book-Nodejs/
 
@@ -46,7 +46,7 @@ Book-Nodejs/
 ├── package-lock.json
 └── README.md
 
-##Prerequisites
+## Prerequisites
 
 Install the following before running the project:
 - Node.js and npm
@@ -55,7 +55,7 @@ Install the following before running the project:
 - Postman (to test API endpoints)
 Make sure the local MongoDB server is running on its default port 27017.
 
-Installation and Setup
+### Installation and Setup
 
 1. Open the project folder
 Open a terminal in the Book-Nodejs project directory.
@@ -82,7 +82,7 @@ Use Postman with this base URL:
 http://localhost:5000
 
 
-##API Endpoints 
+## API Endpoints 
 
 All book endpoints are mounted under /api/book.
 
@@ -195,14 +195,14 @@ Example success response:
 }
 If the record does not exist, the API returns a 404 response.
 
-##Database
+## Database
 
 - Database name: book
 - Collection: books (Mongoose pluralizes the book model name by default)
 - Connection URL: mongodb://localhost:27017/book
 You can open MongoDB Compass and connect to the local server to view the database and its book records.
 
-##Notes 
+## Notes 
 
 - The server port is 5000.
 - The project uses CommonJS (require / module.exports).
@@ -210,6 +210,6 @@ You can open MongoDB Compass and connect to the local server to view the databas
 - A separate retrieve-single-book-by-ID endpoint and quantity update endpoint are not present in the uploaded project.
 - The express-validator package is listed as a dependency, but the current controller performs its checks directly.
 - 
-##License
+## License
 
 ISC vaishvi 
