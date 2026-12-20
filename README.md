@@ -1,6 +1,9 @@
 Book Management System
+
 A backend REST API project built with Node.js, Express.js, MongoDB, and Mongoose. This project performs CRUD (Create, Read, Update, Delete) operations on book records stored in a local MongoDB database.
+
 Features
+
 - Connects to a local MongoDB database named book.
 - Creates a new book record.
 - Retrieves all book records.
@@ -8,17 +11,21 @@ Features
 - Deletes a book record by ID.
 - Uses JSON request and response data.
 - Handles basic empty-field checks and API errors.
+- 
 Tech Stack
-Technology	Purpose
-Node.js	JavaScript runtime
-Express.js	REST API framework
-MongoDB	NoSQL database
-Mongoose	MongoDB object modeling (ODM)
-body-parser	Parses URL-encoded request data
-express-validator	Validation package included in dependencies
-Postman	API testing
-MongoDB Compass	Database GUI
+
+| Technology | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| Express.js | REST API framework |
+| MongoDB | NoSQL database |
+| Mongoose | MongoDB object modeling (ODM) |
+| body-parser | Parses URL-encoded request data |
+| express-validator | Validation package included in dependencies |
+| Postman | API testing |
+| MongoDB Compass | Database GUI |
 Project Structure
+
 Book-Nodejs/
 ├── src/
 │   ├── config/
@@ -35,39 +42,50 @@ Book-Nodejs/
 ├── package.json                     # Project dependencies
 ├── package-lock.json
 └── README.md
+
 Prerequisites
+
 Install the following before running the project:
 - Node.js and npm
 - MongoDB Community Server
 - MongoDB Compass (optional, to view database records)
 - Postman (to test API endpoints)
 Make sure the local MongoDB server is running on its default port 27017.
+
 Installation and Setup
+
 1. Open the project folder
 Open a terminal in the Book-Nodejs project directory.
+
 2. Install dependencies
 npm install
-3. Start MongoDB
+4. Start MongoDB
 Start your local MongoDB server. In MongoDB Compass, connect using:
 mongodb://localhost:27017
 The application connects to the book database:
 mongodb://localhost:27017/book
-4. Start the Node.js server
+5. Start the Node.js server
 node server.js
 The server listens on port 5000. When the connection succeeds, the terminal should show messages similar to:
 server is running on port 5000
 DB Connected!
-5. Test the API
+6. Test the API
 Use Postman with this base URL:
 http://localhost:5000
+
+
 API Endpoints
+
 All book endpoints are mounted under /api/book.
-Operation	Method	Endpoint
-Welcome / API check	GET	/book
-Create book	POST	/api/book
-Retrieve all books	GET	/api/book
-Update book by ID	PUT	/api/book/:id
-Delete book by ID	DELETE	/api/book/:id
+
+| Operation | Method | Endpoint |
+|---|---|---|
+| Welcome / API check | GET | `/book` |
+| Create book | POST | `/api/book` |
+| Retrieve all books | GET | `/api/book` |
+| Update book by ID | PUT | `/api/book/:id` |
+| Delete book by ID | DELETE | `/api/book/:id` |
+
 1. Welcome / API Check
 Method: GET
 URL: http://localhost:5000/book
@@ -163,16 +181,22 @@ Example success response:
   }
 }
 If the record does not exist, the API returns a 404 response.
+
 Database
+
 - Database name: book
 - Collection: books (Mongoose pluralizes the book model name by default)
 - Connection URL: mongodb://localhost:27017/book
 You can open MongoDB Compass and connect to the local server to view the database and its book records.
+
 Notes
+
 - The server port is 5000.
 - The project uses CommonJS (require / module.exports).
 - The current implementation provides create, retrieve-all, update, and delete endpoints.
 - A separate retrieve-single-book-by-ID endpoint and quantity update endpoint are not present in the uploaded project.
 - The express-validator package is listed as a dependency, but the current controller performs its checks directly.
+- 
 License
+
 ISC vaishvi 
